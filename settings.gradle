@@ -14,13 +14,13 @@ buildscript {
     }
 
     dependencies {
-        classpath "org.mifos.conventions.gradle:mifos-conventions-gradle-boot-imperative:0.1.0-SNAPSHOT"
+        classpath "org.mifos.conventions.gradle:central-conventions-gradle-boot-imperative:0.1.0-SNAPSHOT"
     }
 }
 
 apply plugin: "org.mifos.conventions.gradle.boot.layout"
 
-rootProject.name = "mifos-commons-oas-imperative"
+rootProject.name = "central-commons-oas-imperative"
 
 mifos {
     project {
