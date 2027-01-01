@@ -6516,7 +6516,8 @@ components:
         id:
           description: The unique identifier for the filter.
           readOnly: true
-          type: string
+          format: int64
+          type: integer
         jql:
           description: >-
             The JQL query for the filter. For example, *project = SSP AND
@@ -16103,7 +16104,8 @@ components:
         id:
           description: The ID of the project category.
           readOnly: true
-          type: string
+          format: int64
+          type: integer
         name:
           description: >-
             The name of the project category. Required on create, optional on
